@@ -37,5 +37,5 @@ Shizuku+ 提供完全可自定义的 Material 3 表现力主界面：
 
 ---
 
-> 📌 **关于本译文**：本 Wiki 是 [Shizuku+ 官方 Wiki](https://github.com/thejaustin/ShizukuPlus/wiki) 的中文翻译，基于上游 Wiki 仓库提交 `c0c7d5a31bc34af4a43a2ff18354fa1ac6aaa2bb`（短号 `c0c7d5a`）译出。上游此后若继续更新，本译文可能滞后于英文原版。
+> 📌 **关于本译文**：本 Wiki 是 Shizuku+ 官方 Wiki 的中文翻译，基线提交 [`c0c7d5a`](https://github.com/thejaustin/ShizukuPlus/wiki/_history)。上游此后若继续更新，本译文可能滞后于英文原版。
 
