@@ -34,3 +34,8 @@ Shizuku+ 提供完全可自定义的 Material 3 表现力主界面：
 *   **悬浮导航栏（实验性）：** 可选的底部悬浮胶囊栏，让你在主页、已授权应用、功能中心与设置之间轻松跳转。可在 **设置 → 个性化** 中开关。
 
 开发者集成请参阅 [Plus API 文档](https://github.com/thejaustin/ShizukuPlus-API)。
+
+---
+
+> 📌 **关于本译文**：本 Wiki 是 [Shizuku+ 官方 Wiki](https://github.com/thejaustin/ShizukuPlus/wiki) 的中文翻译，基于上游 Wiki 仓库提交 `c0c7d5a31bc34af4a43a2ff18354fa1ac6aaa2bb`（短号 `c0c7d5a`）译出。上游此后若继续更新，本译文可能滞后于英文原版。
+
